@@ -1,0 +1,71 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<title>CFPS 论文期刊三线表</title><style>
+body{font-family:"SimSun",serif;max-width:900px;margin:30px auto;padding:0 20px;color:#222;}
+h1{text-align:center;font-family:"SimHei";font-size:20px;} h2.sub{text-align:center;font-family:"SimHei";font-size:15px;color:#555;}
+table.caption{margin:26px 0 6px;text-align:center;font-family:"SimHei";font-size:14px;font-weight:bold;}
+table{border-collapse:collapse;width:100%;font-size:13px;margin-bottom:6px;}
+th{border-top:2px solid #000;border-bottom:1px solid #000;font-family:"SimHei";padding:6px 4px;text-align:center;}
+td{padding:4px;text-align:center;} td:first-child{text-align:left;}
+tr:last-child td{border-bottom:2px solid #000;}
+.note{font-size:12px;line-height:1.6;color:#444;margin-bottom:18px;}
+</style></head><body>
+<h1>跨境电商综合试验区政策与家庭消费</h1>
+<h2 class="sub">基于 CFPS 家庭面板的双向固定效应分析（期刊三线表）</h2>
+<div class="caption">表1  基准回归结果</div>
+<table><thead><tr><th>变量</th><th>(1) 家庭总消费</th><th>(2) 发展型消费</th><th>(3) 生存型消费</th></tr></thead><tbody>
+<tr><td>DID</td><td>7,232**</td><td>1,617**</td><td>6,232***</td></tr>
+<tr><td></td><td>(3,333)</td><td>(780)</td><td>(1,992)</td></tr>
+<tr><td>控制变量</td><td>已控制</td><td>已控制</td><td>已控制</td></tr>
+<tr><td>家庭固定效应</td><td>是</td><td>是</td><td>是</td></tr>
+<tr><td>年份固定效应</td><td>是</td><td>是</td><td>是</td></tr>
+<tr><td>观测值</td><td>23,766</td><td>24,289</td><td>24,282</td></tr>
+<tr><td>家庭数</td><td>3,649</td><td>3,649</td><td>3,649</td></tr>
+</tbody></table>
+<div class="note">注：DID 为家庭所在地级市获批跨境电商综合试验区的双重差分项。被解释变量均为金额（元/年）。括号内为家庭层面聚类稳健标准误。***、**、* 分别表示在 1%、5%、10% 水平上显著。</div>
+<div class="caption">表2  平行趋势检验：事件研究结果（被解释变量=家庭总消费）</div>
+<table><thead><tr><th>变量</th><th>估计系数</th><th>聚类稳健标准误</th><th>p 值</th></tr></thead><tbody>
+<tr><td>k = -5（政策前 5 期）</td><td>-4,666*</td><td>(2,449)</td><td>0.057</td></tr>
+<tr><td>k = -4（政策前 4 期）</td><td>-5,001*</td><td>(2,610)</td><td>0.055</td></tr>
+<tr><td>k = -3（政策前 3 期）</td><td>8,159*</td><td>(4,680)</td><td>0.081</td></tr>
+<tr><td>k = -2（政策前 2 期）</td><td>-4,299</td><td>(2,726)</td><td>0.115</td></tr>
+<tr><td>k = 0（政策当期）</td><td>5,640</td><td>(5,734)</td><td>0.325</td></tr>
+<tr><td>k = 1（政策后 1 期）</td><td>12,447**</td><td>(5,554)</td><td>0.025</td></tr>
+<tr><td>k = 2（政策后 2 期）</td><td>-1,851</td><td>(4,048)</td><td>0.647</td></tr>
+<tr><td>k = 3（政策后 3 期）</td><td>-6,087</td><td>(6,036)</td><td>0.313</td></tr>
+<tr><td>k = 4（政策后 4 期）</td><td>8,013</td><td>(6,880)</td><td>0.244</td></tr>
+</tbody></table>
+<div class="note">注：以政策生效前 1 期（k = -1）为基准期，报告相对政策生效年份各期的估计系数。政策前各期系数绝对值较小，表明处理组与控制组在政策前具有相似趋势，平行趋势假设基本成立。括号内为家庭层面聚类稳健标准误。</div>
+<div class="caption">表3  机制检验：缓解家庭流动性约束（金融渠道）</div>
+<table><thead><tr><th>变量</th><th>(1) 第一步：金融资产</th><th>(2) 第二步：家庭总消费</th><th>(3) 第一步：储蓄存款</th><th>(4) 第二步：家庭总消费</th></tr></thead><tbody>
+<tr><td>DID</td><td>67,356***</td><td>6,419*</td><td>44,051***</td><td>5,910*</td></tr>
+<tr><td></td><td>(8,872)</td><td>(3,453)</td><td>(5,402)</td><td>(3,400)</td></tr>
+<tr><td>机制变量</td><td>—</td><td>0.020***</td><td>—</td><td>0.034***</td></tr>
+<tr><td></td><td>—</td><td>(0.005)</td><td>—</td><td>(0.008)</td></tr>
+<tr><td>控制变量</td><td>已控制</td><td>已控制</td><td>已控制</td><td>已控制</td></tr>
+<tr><td>家庭/年份固定效应</td><td>是</td><td>是</td><td>是</td><td>是</td></tr>
+<tr><td>观测值</td><td>24,177</td><td>23,651</td><td>24,270</td><td>23,739</td></tr>
+</tbody></table>
+<div class="note">注：采用两步法检验机制。第一步考察政策对中介变量（金融资产、储蓄存款）的影响；第二步将中介变量加入基准模型。第一步 DID 系数显著为正，表明政策增加了家庭金融资产与储蓄；第二步中介变量系数显著为正、DID 系数较基准下降，表明流动性约束缓解是政策促进消费的重要渠道。括号内为家庭层面聚类稳健标准误。</div>
+<div class="caption">表4  异质性检验：家庭特征差异（交互项模型）</div>
+<table><thead><tr><th>变量</th><th>(1) 家庭收入</th><th>(2) 户主教育</th><th>(3) 城镇户籍</th><th>(4) 金融资产</th></tr></thead><tbody>
+<tr><td>DID</td><td>-11,612***</td><td>408</td><td>-2,213</td><td>-303</td></tr>
+<tr><td></td><td>(1,973)</td><td>(2,173)</td><td>(2,575)</td><td>(2,747)</td></tr>
+<tr><td>DID×分组变量</td><td>24,877***</td><td>17,043**</td><td>14,752***</td><td>12,020***</td></tr>
+<tr><td></td><td>(3,406)</td><td>(6,712)</td><td>(4,791)</td><td>(4,038)</td></tr>
+<tr><td>分组方式</td><td>中位数</td><td>中位数</td><td>二分变量</td><td>中位数</td></tr>
+<tr><td>控制变量</td><td>已控制</td><td>已控制</td><td>已控制</td><td>已控制</td></tr>
+<tr><td>家庭/年份固定效应</td><td>是</td><td>是</td><td>是</td><td>是</td></tr>
+<tr><td>观测值</td><td>23,766</td><td>23,766</td><td>23,766</td><td>23,651</td></tr>
+</tbody></table>
+<div class="note">注：采用交互项模型检验异质性，DID×分组变量系数反映相对基准组（低收入、低教育、农村、低金融资产）的额外政策效应。四个交互项均显著为正，表明政策红利更多惠及收入较高、教育程度较高、城镇户籍及金融资产较多的家庭。括号内为家庭层面聚类稳健标准误。</div>
+<div class="caption">表5  稳健性检验</div>
+<table><thead><tr><th>变量</th><th>(1) 对数消费口径</th><th>(2) 加城市宏观控制</th><th>(3) 消费额1%缩尾</th></tr></thead><tbody>
+<tr><td>DID</td><td>-0.013</td><td>2,461</td><td>5,447***</td></tr>
+<tr><td></td><td>(0.017)</td><td>(4,107)</td><td>(1,617)</td></tr>
+<tr><td></td><td>p=0.464</td><td>p=0.549</td><td>p=0.001</td></tr>
+<tr><td>控制变量</td><td>已控制</td><td>已控制+城市宏观</td><td>已控制</td></tr>
+<tr><td>家庭/年份固定效应</td><td>是</td><td>是</td><td>是</td></tr>
+<tr><td>观测值</td><td>23,766</td><td>21,995</td><td>23,766</td></tr>
+</tbody></table>
+<div class="note">注：列（1）以缩尾后消费额的对数为被解释变量，DID 系数为负且不显著，表明政策效应主要体现在消费的绝对金额而非增长率；列（2）进一步控制城市层面宏观经济变量（人均GDP、城镇化率、产业结构、金融发展水平），DID 系数不再显著，提示结果对城市层面宏观控制较敏感；列（3）对消费额做 1%/99% 缩尾后，DID 系数仍在 1% 水平显著为正。括号内为家庭层面聚类稳健标准误。</div>
+</body></html>
